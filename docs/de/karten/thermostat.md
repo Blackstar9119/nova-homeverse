@@ -112,6 +112,7 @@ modes: [heat, auto, off]
 | `show_modes` / `modes` | `true` / alle | Modus-Knöpfe |
 | `show_presets` | `false` | Preset-Knöpfe |
 | `compact` | `true` | Kompaktes Layout |
+| `show_area` | `false` | Raum aus Home Assistant vor den Namen setzen („Heizung“ → „Badezimmer Heizung“). Ein eigener Name bleibt. |
 | `step` | vom Gerät | Schrittweite ± |
 
 ---
